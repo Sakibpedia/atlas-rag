@@ -1,0 +1,20 @@
+{"id":"q-001","query":"How does self-attention compute attention weights?","gold":["doc-001"],"answer_terms":["softmax","dot product"]}
+{"id":"q-002","query":"What does the k1 parameter control in BM25?","gold":["doc-002"],"answer_terms":["saturates","term frequency"]}
+{"id":"q-003","query":"How is term frequency inverse document frequency defined?","gold":["doc-003"],"answer_terms":["log","document frequency"]}
+{"id":"q-004","query":"Which matrix operation does latent semantic analysis use?","gold":["doc-004","doc-020"],"answer_terms":["singular value decomposition"]}
+{"id":"q-005","query":"Why should a retrieval system include source citations?","gold":["doc-005"],"answer_terms":["verify","grounding"]}
+{"id":"q-006","query":"What does a reranker do in a retrieval pipeline?","gold":["doc-006"],"answer_terms":["reorders","candidate"]}
+{"id":"q-007","query":"How does byte pair encoding create subword tokens?","gold":["doc-007"],"answer_terms":["merges","frequent"]}
+{"id":"q-008","query":"Why normalize vectors before computing cosine similarity?","gold":["doc-008","doc-021"],"answer_terms":["unit length","dot product"]}
+{"id":"q-009","query":"Why do document chunking strategies use overlap?","gold":["doc-009"],"answer_terms":["context","boundaries"]}
+{"id":"q-010","query":"Which metric scores the position of the first relevant result?","gold":["doc-010"],"answer_terms":["reciprocal","rank"]}
+{"id":"q-011","query":"How can a RAG system avoid hallucination?","gold":["doc-011","doc-005"],"answer_terms":["abstain","evidence"]}
+{"id":"q-012","query":"What is prompt injection and how can it be defended?","gold":["doc-012"],"answer_terms":["untrusted","instructions"]}
+{"id":"q-013","query":"How does entropy help detect leaked credentials?","gold":["doc-013"],"answer_terms":["random","heuristic"]}
+{"id":"q-014","query":"What happens during a TCP connect scan?","gold":["doc-014"],"answer_terms":["handshake","concurrency"]}
+{"id":"q-015","query":"How does a z-score flag unusual log lines?","gold":["doc-015"],"answer_terms":["standard deviations","baseline"]}
+{"id":"q-016","query":"What is Laplace smoothing in Naive Bayes?","gold":["doc-016"],"answer_terms":["unseen","zero"]}
+{"id":"q-017","query":"What does the learning rate do in gradient descent?","gold":["doc-017"],"answer_terms":["step size","hyperparameter"]}
+{"id":"q-018","query":"Which loss function trains logistic regression?","gold":["doc-018"],"answer_terms":["cross entropy","sigmoid"]}
+{"id":"q-019","query":"How does reciprocal rank fusion combine ranked lists?","gold":["doc-022"],"answer_terms":["rank","constant"]}
+{"id":"q-020","query":"What are the steps of an agent loop?","gold":["doc-024"],"answer_terms":["plan","reflect"]}

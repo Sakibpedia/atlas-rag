@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "atlas-rag"
+version = "0.1.0"
+description = "Agentic retrieval-augmented generation from scratch: BPE, BM25, LSA, learned reranking, grounded answers and an IR evaluation harness"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "S M Nazmuz Sakib" }]
+keywords = ["rag", "retrieval", "numpy", "bm25", "agents", "evaluation", "nlp"]
+dependencies = ["numpy>=1.24"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+atlas-rag = "atlas_rag.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["atlas_rag*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
